@@ -1,0 +1,15 @@
+{
+  "name": "practice-npm",
+  "version": "1.0.0",
+  "description": "here i will practive npm",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Anshu Chaudhary",
+  "license": "ISC",
+  "dependencies": {
+    "random-names-generator": "^1.0.2",
+    "superheros": "^1.0.0"
+  }
+}
