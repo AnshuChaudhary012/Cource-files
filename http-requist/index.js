@@ -4,8 +4,15 @@ const port = 3000;
 // always remember useing methods i foget most of the time 
 
 app.get("/", (req , res)=>{
-console.log(req.rawHeaders);
+res.send (`<h1><center>Heading here </center></h1>`);
 });
+
+app.get("/about", (req, res)=> {
+ res.send(`<h1> this is about page`)
+})
+app.get("/home", (req, res)=> {
+ res.send(`<h1> this is home page`)
+})
 
 
 
